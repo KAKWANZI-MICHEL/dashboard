@@ -1,0 +1,51 @@
+/* src/pages/Analytics.css */
+.analytics-page {
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.analytics-page h2 {
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.analytics-page p {
+  color: #555;
+  font-size: 1rem;
+}
+
+.chart-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.chart-box {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border: 1px solid #eaeaea;
+}
+
+.chart-box h3 {
+  margin-top: 0;
+  color: #2c3e50;
+  font-size: 1.2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .analytics-page {
+    padding: 1rem;
+  }
+
+  .chart-box {
+    padding: 1rem;
+  }
+
+  .chart-container {
+    gap: 1.5rem;
+  }
+}
